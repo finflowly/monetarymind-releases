@@ -1,0 +1,50 @@
+<p align="center">
+  <img src="bilder/banner.png" alt="Monetary Mind: your finances belong to you. The app’s “Today” page is shown in German." width="100%">
+</p>
+
+[Deutsch](README.md)
+
+# Monetary Mind
+
+A free household budget app for Windows, made for Germany. Budget book, contract folder and net worth overview in one place. Your financial data is stored in an encrypted database on your own PC, not with the developer. No user account, no ads, no telemetry.
+
+**[Download Monetary-Mind-Setup.exe](https://github.com/finflowly/monetarymind-releases/releases/latest/download/Monetary-Mind-Setup.exe)** (about 60 MB, 64-bit Windows)
+
+The picture above shows the German interface, with an invented household.
+
+## At a glance
+
+| Fact | Monetary Mind 0.15.0 |
+|---|---|
+| **Price** | Free, no subscription, ads or user account |
+| **System** | Windows, 64-bit |
+| **Languages** | German and English |
+| **Bank access** | Direct from many German banks (FinTS), read-only, optional |
+| **File import** | CSV, Excel, CAMT.053, MT940 and SUPA |
+| **Storage** | Encrypted database on your PC, no cloud run by the developer |
+| **Licence** | Free to use, not open source |
+
+## What it does
+
+- Shows how much is left until your next payday, per day and per week.
+- Adds up everything you still owe and tells you when the last instalment is due.
+- Notices price increases and reminds you of cancellation deadlines.
+- Works out what a large expense would change before you spend the money.
+- Covers budgets, savings goals, invoices, net worth, donations, zakat, ma’aser and tithe.
+- Takes transactions from your bank, from a file or typed in by hand. It cannot transfer money.
+
+## Installing
+
+Windows will probably show a SmartScreen warning, because the installer does not carry a publisher certificate yet. Choose **More info**, then **Run anyway**, but only if you downloaded the file from this page. If Smart App Control is active on Windows 11, the app cannot currently be installed on that PC. Please don’t switch that protection off just for this app.
+
+## What it connects to
+
+Your bank, if you set it up. GitHub, to check for updates, which you can switch off. Rate services for currencies, securities and crypto, if you use them. The interface runs in Microsoft’s WebView2, which may send technical data to Microsoft. The app lists its connections under **Settings**.
+
+## Questions
+
+Write to [support@monetarymind.app](mailto:support@monetarymind.app) or [open an issue](https://github.com/finflowly/monetarymind-releases/issues/new/choose). Issues are public, so please leave out account numbers, statements and real amounts.
+
+## Licence
+
+Free to use, but not open source. This repository holds the finished versions, not the source code. The terms are in the app’s settings. The modified LGPL library lib-fints is available in the [source offer](https://github.com/finflowly/monetarymind-releases/releases/tag/lgpl-quellen).

@@ -1,0 +1,13 @@
+name: Idee oder Wunsch
+description: Etwas fehlt dir oder könnte einfacher sein.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "**Dieser Eintrag ist öffentlich.** Bitte keine echten Finanzdaten."
+  - type: textarea
+    id: idee
+    attributes:
+      label: Was möchtest du erreichen, und was fehlt dir dafür?
+    validations:
+      required: true
