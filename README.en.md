@@ -2,7 +2,7 @@
   <img src="bilder/banner.png" alt="Monetary Mind: your finances belong to you. The app’s “Today” page is shown in German." width="100%">
 </p>
 
-[Deutsch](README.md)
+[Website](https://monetarymind.app/en/) · [Deutsch](README.md)
 
 # Monetary Mind
 
@@ -23,6 +23,7 @@ The picture above shows the German interface, with an invented household.
 | **File import** | CSV, Excel, CAMT.053, MT940 and SUPA |
 | **Storage** | Encrypted database on your PC, no cloud run by the developer |
 | **Licence** | Free to use, not open source |
+| **Website** | [monetarymind.app](https://monetarymind.app/en/) |
 
 ## What it does
 

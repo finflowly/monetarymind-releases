@@ -8,7 +8,7 @@
 
 <p align="center">
   Kostenlos · ohne Nutzerkonto · ohne Werbung · ohne Telemetrie<br>
-  <a href="#wer-liest-eigentlich-mit">Wer liest mit?</a> · <a href="#was-die-app-dir-zeigt">Was sie zeigt</a> · <a href="#installieren">Installieren</a> · <a href="#was-sie-nicht-kann">Was sie nicht kann</a> · <a href="https://github.com/finflowly/monetarymind-releases/releases/latest">Neu in dieser Version</a> · <a href="README.en.md">English</a>
+  <a href="https://monetarymind.app/de/">Website</a> · <a href="#wer-liest-eigentlich-mit">Wer liest mit?</a> · <a href="#was-die-app-dir-zeigt">Was sie zeigt</a> · <a href="#installieren">Installieren</a> · <a href="#was-sie-nicht-kann">Was sie nicht kann</a> · <a href="https://github.com/finflowly/monetarymind-releases/releases/latest">Neu in dieser Version</a> · <a href="README.en.md">English</a>
 </p>
 
 Wie viel kannst du bis zum nächsten Gehalt noch ausgeben? Was zahlst du insgesamt noch ab? Und wer liest eigentlich mit, wenn du das alles einer App anvertraust?
@@ -28,6 +28,7 @@ Monetary Mind ist Haushaltsbuch, Vertragsordner und Vermögensübersicht in eine
 | **Dateiimport** | CSV, Excel, CAMT.053, MT940 und SUPA |
 | **Speicherort** | Verschlüsselte Datenbank auf deinem PC, keine Cloud des Herstellers |
 | **Lizenz** | Kostenlos nutzbar, nicht quelloffen |
+| **Website** | [monetarymind.app](https://monetarymind.app/de/) |
 
 ## Wer liest eigentlich mit?
 
