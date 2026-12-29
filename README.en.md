@@ -14,7 +14,7 @@ The picture above shows the German interface, with an invented household.
 
 ## At a glance
 
-| Fact | Monetary Mind 0.15.0 |
+| Fact | Monetary Mind 0.15.1 |
 |---|---|
 | **Price** | Free, no subscription, ads or user account |
 | **System** | Windows, 64-bit |
@@ -32,6 +32,8 @@ The picture above shows the German interface, with an invented household.
 - Works out what a large expense would change before you spend the money.
 - Covers budgets, savings goals, invoices, net worth, donations, zakat, ma’aser and tithe.
 - Takes transactions from your bank, from a file or typed in by hand. It cannot transfer money.
+
+The database key is tied to your Windows account. If you set up a PIN, the app asks for it at startup and locks itself after ten minutes without activity. Without a PIN, anyone at your signed-in PC can open your data, and someone with technical knowledge can get past the PIN too. So lock your PC when you leave it, and make regular backups.
 
 ## Installing
 

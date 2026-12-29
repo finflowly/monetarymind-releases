@@ -19,7 +19,7 @@ Monetary Mind ist Haushaltsbuch, Vertragsordner und Vermögensübersicht in eine
 
 ## Auf einen Blick
 
-| Angabe | Monetary Mind 0.15.0 |
+| Angabe | Monetary Mind 0.15.1 |
 |---|---|
 | **Preis** | Kostenlos, ohne Abo, Werbung oder Nutzerkonto |
 | **System** | Windows, 64 Bit |
@@ -42,7 +42,7 @@ Ganz ohne Internet arbeitet die App trotzdem nicht. Deshalb zeigt sie dir unter 
 - **Kurse für Währungen, Wertpapiere und Krypto:** nur wenn du sie nutzt. Der jeweilige Dienst erfährt dann, wonach gefragt wird, zum Beispiel das Kürzel einer Kryptowährung.
 - **Windows selbst:** Die Oberfläche läuft in WebView2, einem Baustein von Microsoft. Er kann technische Daten an Microsoft senden. Das steuert die App nicht.
 
-Ehrlich gesagt gehört auch das dazu: Der Schlüssel zur Datenbank hängt an deinem Windows-Benutzerkonto. Wer an deinem angemeldeten PC sitzt, kommt an deine Daten. Sperr den PC also, wenn du gehst, und lege regelmäßig eine Sicherung an.
+Ehrlich gesagt gehört auch das dazu: Mit einer PIN sperrst du die App: Dann fragt sie beim Start danach und sperrt sich nach zehn Minuten Pause selbst. Der Schlüssel zur Datenbank hängt aber an deinem Windows-Benutzerkonto. Ohne PIN kommt an deine Daten, wer an deinem angemeldeten PC sitzt, und wer sich auskennt, kommt auch an der PIN vorbei. Sperr den PC also, wenn du gehst, und lege regelmäßig eine Sicherung an.
 
 ## So sieht sie aus
 
@@ -58,7 +58,7 @@ Hell oder dunkel, wie du magst. Klick auf ein Bild, um es groß zu sehen.
 
 ## Was die App dir zeigt
 
-Drei erfundene Haushalte, drei verschiedene Fragen. Alle Bilder auf dieser Seite stammen aus Version 0.15.0 und zeigen erfundene Daten.
+Drei erfundene Haushalte, drei verschiedene Fragen. Alle Bilder auf dieser Seite zeigen erfundene Daten.
 
 ### „Reicht es bis zum Gehalt?“
 
@@ -157,7 +157,7 @@ Damit du es vor dem Installieren weißt:
 
 Hinter Monetary Mind steht keine Firma, sondern ich, Gunnar. Ich habe mehr als zehn Haushaltsbücher ausprobiert, auf Windows, Mac, Linux und Android. Programmieren habe ich nie gelernt. Mein eigenes gebaut habe ich trotzdem, mit Claude Code.
 
-Vor der Veröffentlichung von 0.15.0 liefen 43.557 automatische Tests. Denn wenn eine App sagt, was bis zum Gehalt noch übrig ist, muss die Zahl stimmen. Und wenn du ihr nicht glaubst: Neben vielen Zahlen steht „So wird gerechnet“.
+Vor der Veröffentlichung von 0.15.1 liefen 43.752 automatische Tests. Denn wenn eine App sagt, was bis zum Gehalt noch übrig ist, muss die Zahl stimmen. Und wenn du ihr nicht glaubst: Neben vielen Zahlen steht „So wird gerechnet“.
 
 ## Fragen, Fehler, Ideen
 
