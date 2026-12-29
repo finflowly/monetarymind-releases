@@ -42,7 +42,7 @@ Ganz ohne Internet arbeitet die App trotzdem nicht. Deshalb zeigt sie dir unter 
 - **Kurse für Währungen, Wertpapiere und Krypto:** nur wenn du sie nutzt. Der jeweilige Dienst erfährt dann, wonach gefragt wird, zum Beispiel das Kürzel einer Kryptowährung.
 - **Windows selbst:** Die Oberfläche läuft in WebView2, einem Baustein von Microsoft. Er kann technische Daten an Microsoft senden. Das steuert die App nicht.
 
-Ehrlich gesagt gehört auch das dazu: Mit einer PIN sperrst du die App: Dann fragt sie beim Start danach und sperrt sich nach zehn Minuten Pause selbst. Der Schlüssel zur Datenbank hängt aber an deinem Windows-Benutzerkonto. Ohne PIN kommt an deine Daten, wer an deinem angemeldeten PC sitzt, und wer sich auskennt, kommt auch an der PIN vorbei. Sperr den PC also, wenn du gehst, und lege regelmäßig eine Sicherung an.
+Ehrlich gesagt gehört auch das dazu: Beim ersten Start legst du eine PIN oder ein Passwort fest. Die App fragt bei jedem Start danach und sperrt sich nach zehn Minuten Pause selbst. Entfernst du die PIN in den Einstellungen, fällt diese Sperre weg. Der Schlüssel zur Datenbank hängt an deinem Windows-Benutzerkonto. Wer sich auskennt und an deinem angemeldeten PC sitzt, kommt deshalb auch an der Sperre vorbei. Sperr den PC also, wenn du gehst, und lege regelmäßig eine Sicherung an.
 
 ## So sieht sie aus
 
