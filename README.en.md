@@ -14,13 +14,13 @@ The picture above shows the German interface, with an invented household.
 
 ## At a glance
 
-| Fact | Monetary Mind 0.15.1 |
+| Fact | Monetary Mind 0.15.2 |
 |---|---|
 | **Price** | Free, no subscription, ads or user account |
 | **System** | Windows, 64-bit |
 | **Languages** | German and English |
 | **Bank access** | Direct from many German banks (FinTS), read-only, optional |
-| **File import** | CSV, Excel, CAMT.053, MT940 and SUPA |
+| **File import** | CSV, Excel, CAMT.052 and CAMT.053 (also as ZIP), MT940 and SUPA |
 | **Storage** | Encrypted database on your PC, no cloud run by the developer |
 | **Licence** | Free to use, not open source |
 | **Website** | [monetarymind.app](https://monetarymind.app/en/) |

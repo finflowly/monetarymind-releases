@@ -19,13 +19,13 @@ Monetary Mind ist Haushaltsbuch, Vertragsordner und Vermögensübersicht in eine
 
 ## Auf einen Blick
 
-| Angabe | Monetary Mind 0.15.1 |
+| Angabe | Monetary Mind 0.15.2 |
 |---|---|
 | **Preis** | Kostenlos, ohne Abo, Werbung oder Nutzerkonto |
 | **System** | Windows, 64 Bit |
 | **Sprachen** | Deutsch und Englisch |
 | **Bankabruf** | Direkt bei vielen deutschen Banken (FinTS), nur lesend, freiwillig |
-| **Dateiimport** | CSV, Excel, CAMT.053, MT940 und SUPA |
+| **Dateiimport** | CSV, Excel, CAMT.052 und CAMT.053 (auch als ZIP), MT940 und SUPA |
 | **Speicherort** | Verschlüsselte Datenbank auf deinem PC, keine Cloud des Herstellers |
 | **Lizenz** | Kostenlos nutzbar, nicht quelloffen |
 | **Website** | [monetarymind.app](https://monetarymind.app/de/) |
@@ -158,7 +158,7 @@ Damit du es vor dem Installieren weißt:
 
 Hinter Monetary Mind steht keine Firma, sondern ich, Gunnar. Ich habe mehr als zehn Haushaltsbücher ausprobiert, auf Windows, Mac, Linux und Android. Programmieren habe ich nie gelernt. Mein eigenes gebaut habe ich trotzdem, mit Claude Code.
 
-Vor der Veröffentlichung von 0.15.1 liefen 43.752 automatische Tests. Denn wenn eine App sagt, was bis zum Gehalt noch übrig ist, muss die Zahl stimmen. Und wenn du ihr nicht glaubst: Neben vielen Zahlen steht „So wird gerechnet“.
+Vor der Veröffentlichung von 0.15.2 liefen 43.901 automatische Tests. Denn wenn eine App sagt, was bis zum Gehalt noch übrig ist, muss die Zahl stimmen. Und wenn du ihr nicht glaubst: Neben vielen Zahlen steht „So wird gerechnet“.
 
 ## Fragen, Fehler, Ideen
 
