@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="bilder/banner.png" alt="Monetary Mind: Deine Finanzen gehören dir. Das kostenlose Haushaltsbuch für deinen Windows-PC. Daneben die Seite „Heute“ der App." width="100%">
+  <img src="bilder/banner.png" alt="Monetary Mind: Deine Finanzen gehören dir. Deine Daten auch. Kein Konto bei uns, kein Vermittler, kein Mitleser. Daneben die Seite „Heute“ der App." width="100%">
 </p>
 
 <p align="center">
@@ -13,7 +13,9 @@
 
 Wie viel kannst du bis zum nächsten Gehalt noch ausgeben? Was zahlst du insgesamt noch ab? Und wer liest eigentlich mit, wenn du das alles einer App anvertraust?
 
-Monetary Mind ist Haushaltsbuch, Vertragsordner und Vermögensübersicht in einer App. Deine Finanzdaten liegen in einer verschlüsselten Datenbank auf deinem Rechner, nicht beim Hersteller.
+Monetary Mind ist Haushaltsbuch, Vertragsordner und Vermögensübersicht in einer App, kostenlos für Windows.
+
+**Deine Finanzen gehören dir. Deine Daten auch.** Kein Konto bei uns, kein Vermittler, kein Mitleser: Deine Finanzdaten liegen in einer verschlüsselten Datenbank auf deinem Rechner, nicht beim Hersteller.
 
 **Skeptisch? Verständlich.** Du kannst dich umschauen, ohne eine einzige eigene Zahl einzugeben: Die App bringt zwei erfundene Beispielhaushalte mit. Auch später musst du keine Bank verbinden. Du kannst Kontoauszüge als Datei importieren oder von Hand buchen.
 

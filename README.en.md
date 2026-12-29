@@ -1,12 +1,14 @@
 <p align="center">
-  <img src="bilder/banner.png" alt="Monetary Mind: your finances belong to you. The app’s “Today” page is shown in German." width="100%">
+  <img src="bilder/banner-en.png" alt="Monetary Mind: Your finances belong to you. So does your data. No account with us, no middleman, no one reading along. The app’s “Today” page is shown in German." width="100%">
 </p>
 
 [Website](https://monetarymind.app/en/) · [Deutsch](README.md)
 
 # Monetary Mind
 
-A free household budget app for Windows, made for Germany. Budget book, contract folder and net worth overview in one place. Your financial data is stored in an encrypted database on your own PC, not with the developer. No user account, no ads, no telemetry.
+A free household budget app for Windows, made for Germany. Budget book, contract folder and net worth overview in one place, with no ads and no telemetry.
+
+**Your finances belong to you. So does your data.** No account with us, no middleman, no one reading along: your financial data is stored in an encrypted database on your own PC, not with the developer.
 
 **[Download Monetary-Mind-Setup.exe](https://github.com/finflowly/monetarymind-releases/releases/latest/download/Monetary-Mind-Setup.exe)** (about 60 MB, 64-bit Windows)
 
