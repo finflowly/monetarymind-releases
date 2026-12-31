@@ -16,7 +16,7 @@ The picture above shows the German interface, with an invented household.
 
 ## At a glance
 
-| Fact | Monetary Mind 0.15.2 |
+| Fact | Monetary Mind 0.15.3 |
 |---|---|
 | **Price** | Free, no subscription, ads or user account |
 | **System** | Windows, 64-bit |
