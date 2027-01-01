@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="bilder/banner.png" alt="Monetary Mind: Deine Finanzen gehören dir. Deine Daten auch. Kein Konto bei uns, kein Vermittler, kein Mitleser. Daneben die Seite „Heute“ der App." width="100%">
+  <img src="bilder/banner.png" alt="Monetary Mind: Deine Finanzen gehören dir. Deine Daten auch. Kein Konto bei uns, kein Vermittler, kein ungebetener Mitleser. Daneben die Seite „Heute“ der App." width="100%">
 </p>
 
 <p align="center">
@@ -15,19 +15,19 @@ Wie viel kannst du bis zum nächsten Gehalt noch ausgeben? Was zahlst du insgesa
 
 Monetary Mind ist Haushaltsbuch, Vertragsordner und Vermögensübersicht in einer App, kostenlos für Windows.
 
-**Deine Finanzen gehören dir. Deine Daten auch.** Kein Konto bei uns, kein Vermittler, kein Mitleser: Deine Finanzdaten liegen in einer verschlüsselten Datenbank auf deinem Rechner, nicht beim Hersteller.
+**Deine Finanzen gehören dir. Deine Daten auch.** Kein Konto bei uns, kein Vermittler, kein ungebetener Mitleser: Deine Finanzdaten liegen in einer verschlüsselten Datenbank auf deinem Rechner, nicht beim Hersteller.
 
 **Skeptisch? Verständlich.** Du kannst dich umschauen, ohne eine einzige eigene Zahl einzugeben: Die App bringt zwei erfundene Beispielhaushalte mit. Auch später musst du keine Bank verbinden. Du kannst Kontoauszüge als Datei importieren oder von Hand buchen.
 
 ## Auf einen Blick
 
-| Angabe | Monetary Mind 0.15.3 |
+| Angabe | Monetary Mind 0.16.0 |
 |---|---|
 | **Preis** | Kostenlos, ohne Abo, Werbung oder Nutzerkonto |
 | **System** | Windows, 64 Bit |
 | **Sprachen** | Deutsch und Englisch |
 | **Bankabruf** | Direkt bei vielen deutschen Banken (FinTS), nur lesend, freiwillig |
-| **Dateiimport** | CSV, Excel, CAMT.052 und CAMT.053 (auch als ZIP), MT940 und SUPA |
+| **Dateiimport** | CSV, Excel, CAMT.052 und CAMT.053 (auch als ZIP), MT940, OFX, QFX und SUPA |
 | **Speicherort** | Verschlüsselte Datenbank auf deinem PC, keine Cloud des Herstellers |
 | **Lizenz** | Kostenlos nutzbar, nicht quelloffen |
 | **Website** | [monetarymind.app](https://monetarymind.app/de/) |
@@ -43,6 +43,7 @@ Ganz ohne Internet arbeitet die App trotzdem nicht. Deshalb zeigt sie dir unter 
 - **Deine Bank:** nur wenn du sie einrichtest. Die App liest nur. Überweisen kann sie nicht.
 - **Update-Prüfung bei GitHub:** beim Start, abschaltbar. Eingespielt wird nur, was du bestätigst.
 - **Kurse für Währungen, Wertpapiere und Krypto:** nur wenn du sie nutzt. Der jeweilige Dienst erfährt dann, wonach gefragt wird, zum Beispiel das Kürzel einer Kryptowährung.
+- **Eine KI deiner Wahl:** nur wenn du den KI-Zugang einschaltest. Dann kann ein KI-Programm, das du selbst aussuchst, Ausgaben je Monat und Kategorie, Budgets und laufende Verträge ohne Namen lesen, aber nichts ändern. Läuft es bei einem Anbieter im Internet, gehen diese Zahlen an ihn. Anonym sind sie nicht. Die App selbst bringt keine KI mit und ruft keine auf.
 - **Windows selbst:** Die Oberfläche läuft in WebView2, einem Baustein von Microsoft. Er kann technische Daten an Microsoft senden. Das steuert die App nicht.
 
 Ehrlich gesagt gehört auch das dazu: Beim ersten Start legst du eine PIN oder ein Passwort fest. Die App fragt bei jedem Start danach und sperrt sich nach zehn Minuten Pause selbst. Entfernst du die PIN in den Einstellungen, fällt diese Sperre weg. Der Schlüssel zur Datenbank hängt an deinem Windows-Benutzerkonto. Wer sich auskennt und an deinem angemeldeten PC sitzt, kommt deshalb auch an der Sperre vorbei. Sperr den PC also, wenn du gehst, und lege regelmäßig eine Sicherung an.
@@ -88,7 +89,8 @@ Karin und Paul haben ein Polster und möchten das Dach erneuern. Die App rechnet
 | Bereich | Was drinsteckt |
 |---|---|
 | **Buchungen** | Von der Bank geholt, ohne Zwischendienst, aus einer Datei importiert oder von Hand eingetragen. |
-| **Ordnung** | 57 Kategorien und mehr als 2.700 Händler- und Anbieternamen. Was die App nicht kennt, rät sie nicht. Das entscheidest du. |
+| **Ordnung** | 57 Kategorien und mehr als 3.400 Händler- und Anbieternamen. Was die App nicht kennt, rät sie nicht. Das entscheidest du. |
+| **Amazon und PayPal** | Auf dem Kontoauszug steht oft nur der Name des Zahlungswegs. Aus den Dateien, die du dort selbst herunterlädst, ergänzt die App Artikel und Händler. |
 | **Planung** | Monatsplan mit Budgets, Sparziele, Rechnungen, Verträge und Kündigungsfristen. |
 | **Überblick** | Auswertungen, Vermögen, auf Wunsch auch Krypto, und eine Mappe für die Steuer. |
 | **Geben** | Spenden, Zakat mit eigenem Rechner, Ma’aser oder der Zehnt. |
@@ -160,7 +162,7 @@ Damit du es vor dem Installieren weißt:
 
 Hinter Monetary Mind steht keine Firma, sondern ich, Gunnar. Ich habe mehr als zehn Haushaltsbücher ausprobiert, auf Windows, Mac, Linux und Android. Programmieren habe ich nie gelernt. Mein eigenes gebaut habe ich trotzdem, mit Claude Code.
 
-Vor der Veröffentlichung von 0.15.3 liefen 43.965 automatische Tests. Denn wenn eine App sagt, was bis zum Gehalt noch übrig ist, muss die Zahl stimmen. Und wenn du ihr nicht glaubst: Neben vielen Zahlen steht „So wird gerechnet“.
+Vor der Veröffentlichung von 0.16.0 liefen 44.855 automatische Tests. Denn wenn eine App sagt, was bis zum Gehalt noch übrig ist, muss die Zahl stimmen. Und wenn du ihr nicht glaubst: Neben vielen Zahlen steht „So wird gerechnet“.
 
 ## Fragen, Fehler, Ideen
 
@@ -173,3 +175,5 @@ Schreib an [support@monetarymind.app](mailto:support@monetarymind.app) oder [er�
 Monetary Mind ist kostenlos, aber nicht quelloffen. Du darfst die App dauerhaft und auf beliebig vielen eigenen Geräten nutzen. Hier liegen deshalb die fertigen Versionen, nicht der Quellcode. Es gelten die Nutzungsbedingungen in der App unter **Einstellungen › Rechtliches**. Dort stehen auch die Datenschutzerklärung und die Lizenzen aller mitgelieferten Bausteine.
 
 Für den Bankabruf nutzt die App eine geänderte Fassung der Bibliothek [lib-fints](https://github.com/robocode13/lib-fints) (LGPL). Original und Änderungen liegen dauerhaft im [Quellangebot](https://github.com/finflowly/monetarymind-releases/releases/tag/lgpl-quellen). Danke an alle, die daran arbeiten.
+
+Amazon, PayPal und andere genannte Produkt- und Firmennamen können Marken ihrer jeweiligen Inhaber sein. Sie stehen hier nur, um Funktionen zu beschreiben. Monetary Mind ist unabhängig und wird von diesen Unternehmen weder angeboten noch empfohlen.
