@@ -21,7 +21,7 @@ Monetary Mind ist Haushaltsbuch, Vertragsordner und Vermögensübersicht in eine
 
 ## Auf einen Blick
 
-| Angabe | Monetary Mind 0.16.0 |
+| Angabe | Monetary Mind 0.16.2 |
 |---|---|
 | **Preis** | Kostenlos, ohne Abo, Werbung oder Nutzerkonto |
 | **System** | Windows, 64 Bit |
@@ -43,7 +43,7 @@ Ganz ohne Internet arbeitet die App trotzdem nicht. Deshalb zeigt sie dir unter 
 - **Deine Bank:** nur wenn du sie einrichtest. Die App liest nur. Überweisen kann sie nicht.
 - **Update-Prüfung bei GitHub:** beim Start, abschaltbar. Eingespielt wird nur, was du bestätigst.
 - **Kurse für Währungen, Wertpapiere und Krypto:** nur wenn du sie nutzt. Der jeweilige Dienst erfährt dann, wonach gefragt wird, zum Beispiel das Kürzel einer Kryptowährung.
-- **Eine KI deiner Wahl:** nur wenn du den KI-Zugang einschaltest. Dann kann ein KI-Programm, das du selbst aussuchst, Ausgaben je Monat und Kategorie, Budgets und laufende Verträge ohne Namen lesen, aber nichts ändern. Läuft es bei einem Anbieter im Internet, gehen diese Zahlen an ihn. Anonym sind sie nicht. Die App selbst bringt keine KI mit und ruft keine auf.
+- **Eine KI deiner Wahl:** nur wenn du den KI-Zugang einschaltest. Dann kann ein KI-Programm, das du selbst aussuchst, Ausgaben je Monat und Kategorie, Budgets und laufende Verträge ohne Namen lesen, aber nichts ändern. Läuft es bei einem Anbieter im Internet, gehen diese Zahlen an ihn. Anonym sind sie nicht. Der Schlüssel für den Zugang kann im KI-Programm lesbar gespeichert sein. Die App selbst bringt keine KI mit und ruft keine auf.
 - **Windows selbst:** Die Oberfläche läuft in WebView2, einem Baustein von Microsoft. Er kann technische Daten an Microsoft senden. Das steuert die App nicht.
 
 Ehrlich gesagt gehört auch das dazu: Beim ersten Start legst du eine PIN oder ein Passwort fest. Die App fragt bei jedem Start danach und sperrt sich nach zehn Minuten Pause selbst. Entfernst du die PIN in den Einstellungen, fällt diese Sperre weg. Der Schlüssel zur Datenbank hängt an deinem Windows-Benutzerkonto. Wer sich auskennt und an deinem angemeldeten PC sitzt, kommt deshalb auch an der Sperre vorbei. Sperr den PC also, wenn du gehst, und lege regelmäßig eine Sicherung an.
@@ -68,7 +68,7 @@ Drei erfundene Haushalte, drei verschiedene Fragen. Alle Bilder auf dieser Seite
 
 Bei Familie Sommer muss es jeden Monat passen. Ein Blick am Morgen genügt: So viel ist insgesamt noch drin, so viel am Tag, so viel diese Woche.
 
-<p><img src="bilder/sommer-bis-zum-gehalt.png" alt="Kontoverlauf bis 1. Februar und Restrahmen: 767,06 € insgesamt, 38,35 € am Tag, 230,10 € diese Woche." width="100%"></p>
+<p><img src="bilder/sommer-bis-zum-gehalt.png" alt="Kontoverlauf bis 1. Februar mit ausgewähltem Tag, daneben der Restrahmen: 767,06 € insgesamt, 38,35 € am Tag, 230,10 € diese Woche." width="100%"></p>
 
 Wird ein Abo teurer, fällt es auf. Läuft eine Kündigungsfrist ab, erinnert die App. Und ob der Abschlag für den Strom reicht, schätzt sie vor der Abrechnung.
 
@@ -93,7 +93,7 @@ Karin und Paul haben ein Polster und möchten das Dach erneuern. Die App rechnet
 | **Amazon und PayPal** | Auf dem Kontoauszug steht oft nur der Name des Zahlungswegs. Aus den Dateien, die du dort selbst herunterlädst, ergänzt die App Artikel und Händler. |
 | **Planung** | Monatsplan mit Budgets, Sparziele, Rechnungen, Verträge und Kündigungsfristen. |
 | **Überblick** | Auswertungen, Vermögen, auf Wunsch auch Krypto, und eine Mappe für die Steuer. |
-| **Geben** | Spenden, Zakat mit eigenem Rechner, Ma’aser oder der Zehnt. |
+| **Geben** | Spenden mit Summe je Organisation und Jahresvergleich. Dazu eigene Rechner für Zakat, Ma’aser und Zehnt mit kurzen Erklärungen. |
 | **Denkanstöße** | Fragen statt Urteile, ohne Produktempfehlung. Die Antwort gibst du. |
 
 Was du nicht brauchst, schaltest du aus.
@@ -162,7 +162,7 @@ Damit du es vor dem Installieren weißt:
 
 Hinter Monetary Mind steht keine Firma, sondern ich, Gunnar. Ich habe mehr als zehn Haushaltsbücher ausprobiert, auf Windows, Mac, Linux und Android. Programmieren habe ich nie gelernt. Mein eigenes gebaut habe ich trotzdem, mit Claude Code.
 
-Vor der Veröffentlichung von 0.16.0 liefen 44.855 automatische Tests. Denn wenn eine App sagt, was bis zum Gehalt noch übrig ist, muss die Zahl stimmen. Und wenn du ihr nicht glaubst: Neben vielen Zahlen steht „So wird gerechnet“.
+Vor der Veröffentlichung von 0.16.2 liefen 46.125 automatische Tests. Denn wenn eine App sagt, was bis zum Gehalt noch übrig ist, muss die Zahl stimmen. Und wenn du ihr nicht glaubst: Neben vielen Zahlen steht „So wird gerechnet“.
 
 ## Fragen, Fehler, Ideen
 

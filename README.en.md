@@ -16,7 +16,7 @@ The picture above shows an invented household.
 
 ## At a glance
 
-| Fact | Monetary Mind 0.16.0 |
+| Fact | Monetary Mind 0.16.2 |
 |---|---|
 | **Price** | Free, no subscription, ads or user account |
 | **System** | Windows, 64-bit |
@@ -47,7 +47,7 @@ Windows will probably show a SmartScreen warning, because the installer does not
 
 Your bank, if you set it up. GitHub, to check for updates, which you can switch off. Rate services for currencies, securities and crypto, if you use them. The interface runs in Microsoft’s WebView2, which may send technical data to Microsoft. The app lists its connections under **Settings**.
 
-An AI of your choice can read spending per month and category, budgets and current contracts without names, but only if you switch on the AI access. It cannot change anything. If that AI runs at a provider on the internet, these figures go to that provider, and they are not anonymous. The app itself contains no AI and calls none.
+An AI of your choice can read spending per month and category, budgets and current contracts without names, but only if you switch on the AI access. It cannot change anything. If that AI runs at a provider on the internet, these figures go to that provider, and they are not anonymous. The key for the access may be stored in readable form in the AI program. The app itself contains no AI and calls none.
 
 ## Questions
 
